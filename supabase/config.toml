@@ -1,0 +1,2 @@
+[functions.admin-account-emails]
+verify_jwt = true

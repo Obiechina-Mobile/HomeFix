@@ -1,56 +1,41 @@
-# Welcome to your Expo app 👋
+# HomeFix
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+HomeFix contains the Expo mobile app, the Supabase backend, and the React admin
+dashboard. Payments are intentionally not implemented.
 
-## Get started
+## Mobile app
 
-1. Install dependencies
+1. Install dependencies with `npm install`.
+2. Copy `.env.example` to `.env` and set `EXPO_PUBLIC_SUPABASE_URL` and
+   `EXPO_PUBLIC_SUPABASE_ANON_KEY` to your Supabase project URL and publishable
+   (anon) key.
+3. Start the app with `npx expo start`.
 
-   ```bash
-   npm install
-   ```
+The mobile app uses Expo Router and the `homefix` deep-link scheme. Configure
+Supabase Auth redirect URLs before testing signup confirmation or password
+recovery; see [the deployment guide](./docs/DEPLOYMENT.md).
 
-2. Start the app
+## Admin dashboard
 
-   ```bash
-   npx expo start
-   ```
+1. In `admin-web`, install dependencies with `npm install`.
+2. Copy `admin-web/.env.example` to `admin-web/.env.local`.
+3. Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` to the same project URL
+   and publishable (anon) key.
+4. Run `npm run dev` for local development or `npm run build` to create the
+   production bundle.
 
-In the output, you'll find options to open the app in a
+Never place a Supabase service-role key in either frontend environment.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Checks
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+From the repository root:
 
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```text
+npm run test:bookings-db
+npx tsc --noEmit
+npx expo lint
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
-
-### Other setup steps
-
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+From `admin-web`, run `npm run build`. Android export and the ordered Supabase
+migration deployment procedure are documented in
+[docs/DEPLOYMENT.md](./docs/DEPLOYMENT.md).
