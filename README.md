@@ -1,41 +1,79 @@
-# HomeFix
+# HomeFix – Home Services Marketplace
 
-HomeFix contains the Expo mobile app, the Supabase backend, and the React admin
-dashboard. Payments are intentionally not implemented.
+HomeFix is a modern home services marketplace built to connect customers with trusted service professionals. The project includes an Expo mobile application, a Supabase backend, and a React admin dashboard.
 
-## Mobile app
+Customers can discover service providers, explore services, manage bookings, and communicate with professionals.
 
-1. Install dependencies with `npm install`.
-2. Copy `.env.example` to `.env` and set `EXPO_PUBLIC_SUPABASE_URL` and
-   `EXPO_PUBLIC_SUPABASE_ANON_KEY` to your Supabase project URL and publishable
-   (anon) key.
-3. Start the app with `npx expo start`.
+## Project Overview
 
-The mobile app uses Expo Router and the `homefix` deep-link scheme. Configure
-Supabase Auth redirect URLs before testing signup confirmation or password
-recovery; see [the deployment guide](./docs/DEPLOYMENT.md).
+HomeFix aims to make finding and booking reliable home services easier through a simple and professional digital experience.
 
-## Admin dashboard
+## Key Features
 
-1. In `admin-web`, install dependencies with `npm install`.
-2. Copy `admin-web/.env.example` to `admin-web/.env.local`.
-3. Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` to the same project URL
-   and publishable (anon) key.
-4. Run `npm run dev` for local development or `npm run build` to create the
-   production bundle.
+- Customer registration and authentication
+- Customer and service provider profiles
+- Home service categories
+- Service provider discovery
+- Provider portfolios and photos
+- Booking management
+- Customer and provider communication
+- Customer address management
+- Provider verification workflow
+- Admin management capabilities
 
-Never place a Supabase service-role key in either frontend environment.
+## Technology Stack
 
-## Checks
+- React Native
+- Expo
+- Expo Router
+- TypeScript / JavaScript
+- Supabase
+- PostgreSQL
+- React
+- Git and GitHub
 
-From the repository root:
+## Backend
 
-```text
-npm run test:bookings-db
-npx tsc --noEmit
-npx expo lint
-```
+HomeFix uses Supabase for authentication, database management, and application services.
 
-From `admin-web`, run `npm run build`. Android export and the ordered Supabase
-migration deployment procedure are documented in
-[docs/DEPLOYMENT.md](./docs/DEPLOYMENT.md).
+## Project Structure
+
+The project includes:
+
+- **Mobile App:** Expo and React Native application
+- **Backend:** Supabase database and authentication
+- **Admin Dashboard:** React-based administration interface
+
+## Project Status
+
+HomeFix is under active development. Backend integration and end-to-end application testing are ongoing.
+
+Payments are intentionally not implemented.
+
+## Developer
+
+**Obiechina Godfrey Okoye**
+
+GitHub: [Obiechina-Mobile](https://github.com/Obiechina-Mobile)
+
+---
+
+*HomeFix – Making home services easier to find and manage.*
+
+
+
+## Screenshots
+
+### Mobile Application
+
+Add your HomeFix application screenshots here.
+
+![HomeFix Home Screen](home-screen.jpeg)
+
+![HomeFix Login Screen](login-screen.jpeg)
+
+![HomeFix Customer Dashboard](customer-dashboard.jpeg)
+
+![HomeFix Provider Profile](provider-profile.jpeg)
+
+![HomeFix Booking Screen](booking-screen.jpeg)
