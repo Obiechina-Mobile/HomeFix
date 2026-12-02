@@ -64,16 +64,14 @@ GitHub: [Obiechina-Mobile](https://github.com/Obiechina-Mobile)
 
 ## Screenshots
 
-### Mobile Application
+![HomeFix Screenshot 1](<WhatsApp%20Image%202026-12-02%20at%2011.12.47%20AM%20(1).jpeg>)
 
-Add your HomeFix application screenshots here.
+![HomeFix Screenshot 2](<WhatsApp%20Image%202026-12-02%20at%2011.12.47%20AM.jpeg>)
 
-![HomeFix Home Screen](home-screen.jpeg)
+![HomeFix Screenshot 3](<WhatsApp%20Image%202026-12-02%20at%2011.12.48%20AM%20(1).jpeg>)
 
-![HomeFix Login Screen](login-screen.jpeg)
+![HomeFix Screenshot 4](<WhatsApp%20Image%202026-12-02%20at%2011.12.48%20AM.jpeg>)
 
-![HomeFix Customer Dashboard](customer-dashboard.jpeg)
+![HomeFix Screenshot 5](<WhatsApp%20Image%202026-12-02%20at%2011.12.49%20AM.jpeg>)
 
-![HomeFix Provider Profile](provider-profile.jpeg)
-
-![HomeFix Booking Screen](booking-screen.jpeg)
+![HomeFix Screenshot 6](<WhatsApp%20Image%202026-12-02%20at%2011.12.50%20AM%20(3).jpeg>)
